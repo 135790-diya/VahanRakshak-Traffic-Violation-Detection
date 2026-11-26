@@ -1,0 +1,7 @@
+train: D:/VahanRakshak/master_traffic_violation_dataset/train/images
+val: D:/VahanRakshak/master_traffic_violation_dataset/valid/images
+test: D:/VahanRakshak/master_traffic_violation_dataset/test/images
+
+# Phase 2 Expansion: Upgraded from 4 classes to 7 classes!
+nc: 7
+names: ['Plate', 'WithHelmet', 'WithoutHelmet', 'TripleRiding', 'Bus', 'Car', 'Pedestrian']
